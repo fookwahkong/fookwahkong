@@ -10,11 +10,11 @@
   "websiteUrl": null,
   "createdAt": "2021-05-05T04:01:46Z",
   "repoViews": 1,
-  "linesOfCodeChanged": 59193,
-  "linesAdded": 44646,
-  "linesDeleted": 14547,
-  "commitCount": 194,
-  "totalCommits": 525,
+  "linesOfCodeChanged": 59375,
+  "linesAdded": 44743,
+  "linesDeleted": 14632,
+  "commitCount": 195,
+  "totalCommits": 526,
   "totalPullRequests": 26,
   "totalPullRequestReviews": 1,
   "codeByteTotal": 1445410,
@@ -70,14 +70,14 @@
   "repositoriesContributedTo": 0,
   "discussionsStarted": 0,
   "discussionsAnswered": 0,
-  "totalContributions": 562,
+  "totalContributions": 563,
   "contributionStats": {
-    "longestStreak": 117,
-    "currentStreak": 117,
+    "longestStreak": 118,
+    "currentStreak": 118,
     "mostActiveDay": "Friday",
     "averagePerDay": 0.28,
     "averagePerWeek": 1.93,
-    "averagePerMonth": 8.27,
+    "averagePerMonth": 8.28,
     "monthlyBreakdown": [
       {
         "month": "2021-05",
@@ -345,7 +345,7 @@
       },
       {
         "month": "2026-11",
-        "contributions": 27
+        "contributions": 28
       }
     ],
     "yearlyBreakdown": [
@@ -371,7 +371,7 @@
       },
       {
         "year": "2026",
-        "contributions": 478
+        "contributions": 479
       }
     ],
     "peakDay": {
@@ -446,23 +446,23 @@
     "totalTopics": 0,
     "topTopics": [],
     "allTopics": [],
-    "contributionsThisYear": 478,
+    "contributionsThisYear": 479,
     "contributionsLastYear": 75,
-    "yearOverYearGrowth": 537.33,
+    "yearOverYearGrowth": 538.67,
     "mostProductiveMonth": {
       "month": "2026-06",
       "contributions": 156
     }
   },
   "contributionsCollection": {
-    "totalCommitContributions": 525,
+    "totalCommitContributions": 526,
     "restrictedContributionsCount": 0,
     "totalIssueContributions": 0,
     "totalRepositoryContributions": 9,
     "totalPullRequestContributions": 26,
     "totalPullRequestReviewContributions": 1,
     "contributionCalendar": {
-      "totalContributions": 562,
+      "totalContributions": 563,
       "weeks": [
         {
           "contributionDays": [
@@ -9791,8 +9791,16 @@
               "date": "2026-11-27"
             },
             {
-              "contributionCount": 0,
+              "contributionCount": 1,
               "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 0,
+              "date": "2026-11-29"
             }
           ]
         }
@@ -9873,9 +9881,9 @@
   ],
   "closedIssues": 0,
   "openIssues": 0,
-  "fetchedAt": 1795850409654,
+  "fetchedAt": 1795935190458,
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T07:20:09.654Z",
+  "generatedAt": "2026-11-29T06:53:10.458Z",
   "profile": {
     "name": "Ivan Kong",
     "login": "fookwahkong",
@@ -9891,15 +9899,15 @@
     "following": 0
   },
   "profileContributions": {
-    "totalContributions": 562,
-    "totalCommitContributions": 525,
+    "totalContributions": 563,
+    "totalCommitContributions": 526,
     "restrictedContributionsCount": 0,
     "totalIssueContributions": 0,
     "totalRepositoryContributions": 9,
     "totalPullRequestContributions": 26,
     "totalPullRequestReviewContributions": 1,
     "contributionCalendar": {
-      "totalContributions": 562,
+      "totalContributions": 563,
       "weeks": [
         {
           "contributionDays": [
@@ -19228,20 +19236,28 @@
               "date": "2026-11-27"
             },
             {
-              "contributionCount": 0,
+              "contributionCount": 1,
               "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 0,
+              "date": "2026-11-29"
             }
           ]
         }
       ]
     },
     "stats": {
-      "longestStreak": 117,
-      "currentStreak": 117,
+      "longestStreak": 118,
+      "currentStreak": 118,
       "mostActiveDay": "Friday",
       "averagePerDay": 0.28,
       "averagePerWeek": 1.93,
-      "averagePerMonth": 8.27,
+      "averagePerMonth": 8.28,
       "monthlyBreakdown": [
         {
           "month": "2021-05",
@@ -19509,7 +19525,7 @@
         },
         {
           "month": "2026-11",
-          "contributions": 27
+          "contributions": 28
         }
       ],
       "yearlyBreakdown": [
@@ -19535,7 +19551,7 @@
         },
         {
           "year": "2026",
-          "contributions": 478
+          "contributions": 479
         }
       ],
       "peakDay": {
@@ -19585,7 +19601,7 @@
         "nameWithOwner": "fookwahkong/fookwahkong",
         "owner": "fookwahkong",
         "counts": {
-          "commits": 198,
+          "commits": 199,
           "issues": 0,
           "pullRequests": 3,
           "pullRequestReviews": 0,
@@ -19671,7 +19687,7 @@
         "pullRequestReviews": 1,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795850401411
+      "metadataFetchedAt": 1795935182249
     },
     {
       "id": "R_kgDORbvSMw",
@@ -19727,7 +19743,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795850402516
+      "metadataFetchedAt": 1795935183290
     },
     {
       "id": "R_kgDOS3MjeQ",
@@ -19795,7 +19811,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795850402516
+      "metadataFetchedAt": 1795935183290
     },
     {
       "id": "R_kgDOSn0dzQ",
@@ -19812,8 +19828,8 @@
       "viewerPermission": "ADMIN",
       "createdAt": "2026-05-26T01:22:46Z",
       "updatedAt": "2026-11-12T06:50:02Z",
-      "pushedAt": "2026-11-27T07:51:20Z",
-      "defaultBranchOid": "2ed3f8385e73cc007aab433869ed47ef147c89fb",
+      "pushedAt": "2026-11-28T07:20:11Z",
+      "defaultBranchOid": "fe8b52c26333cfa90c1b81d8b973b8955e936724",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": null,
@@ -19826,13 +19842,13 @@
         "owned"
       ],
       "contributionCounts": {
-        "commits": 198,
+        "commits": 199,
         "issues": 0,
         "pullRequests": 3,
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795850402516
+      "metadataFetchedAt": 1795935183290
     },
     {
       "id": "R_kgDOTChFQg",
@@ -19876,7 +19892,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795850402516
+      "metadataFetchedAt": 1795935183290
     }
   ],
   "repoMetrics": {
@@ -19929,20 +19945,20 @@
     ],
     "topTopics": [],
     "contributorStats": {
-      "totalCommits": 194,
-      "linesAdded": 44646,
-      "linesDeleted": 14547,
-      "linesOfCodeChanged": 59193,
-      "reposCompleted": 1,
+      "totalCommits": 195,
+      "linesAdded": 44743,
+      "linesDeleted": 14632,
+      "linesOfCodeChanged": 59375,
+      "reposCompleted": 2,
       "reposPending": 0,
-      "reposFailed": 4
+      "reposFailed": 3
     },
     "traffic": {
       "repoViews": 1,
       "repoViewUniques": 1,
-      "reposCompleted": 4,
+      "reposCompleted": 5,
       "reposPending": 0,
-      "reposFailed": 1
+      "reposFailed": 0
     },
     "repoStats": {
       "totalRepos": 9,
@@ -20011,9 +20027,9 @@
       "totalTopics": 0,
       "topTopics": [],
       "allTopics": [],
-      "contributionsThisYear": 478,
+      "contributionsThisYear": 479,
       "contributionsLastYear": 75,
-      "yearOverYearGrowth": 537.33,
+      "yearOverYearGrowth": 538.67,
       "mostProductiveMonth": {
         "month": "2026-06",
         "contributions": 156
@@ -20024,9 +20040,9 @@
     "readmeSummary": {
       "name": "Ivan Kong",
       "username": "fookwahkong",
-      "totalContributions": 562,
-      "currentStreak": 117,
-      "longestStreak": 117,
+      "totalContributions": 563,
+      "currentStreak": 118,
+      "longestStreak": 118,
       "topLanguages": [
         {
           "languageName": "JavaScript",
@@ -20062,19 +20078,19 @@
       "starsReceived": 1,
       "forksReceived": 0,
       "activeRepos": 6,
-      "refreshedAt": "2026-11-28T07:20:09.654Z",
+      "refreshedAt": "2026-11-29T06:53:10.458Z",
       "complete": false
     },
     "cards": [
       {
         "id": "total-contributions",
         "label": "Total contributions",
-        "value": "562"
+        "value": "563"
       },
       {
         "id": "current-streak",
         "label": "Current streak",
-        "value": "117 days"
+        "value": "118 days"
       },
       {
         "id": "languages",
@@ -20116,7 +20132,7 @@
       },
       {
         "period": "2026",
-        "contributions": 478
+        "contributions": 479
       }
     ],
     "highlights": [
@@ -20150,8 +20166,8 @@
         {
           "id": "contributions",
           "title": "Contribution history",
-          "metric": "562",
-          "supportingText": "117 day longest streak"
+          "metric": "563",
+          "supportingText": "118 day longest streak"
         },
         {
           "id": "repositories",
@@ -20176,9 +20192,9 @@
     "redactedOptionalMetrics": 0
   },
   "collectionStatus": {
-    "startedAt": 1795850392151,
-    "finishedAt": 1795850409654,
-    "durationMs": 17503,
+    "startedAt": 1795935172986,
+    "finishedAt": 1795935190458,
+    "durationMs": 17472,
     "coreComplete": true,
     "complete": false,
     "cache": {
@@ -20191,23 +20207,23 @@
     },
     "backfill": {
       "enabled": true,
-      "completedThisRun": 5,
+      "completedThisRun": 7,
       "pending": 0,
-      "failedThisRun": 5,
+      "failedThisRun": 3,
       "skippedThisRun": 0
     },
     "rateLimit": {
       "graphql": {
         "limit": 5000,
-        "remaining": 4996,
-        "used": 4,
-        "resetAt": "2026-11-28T08:19:57Z"
+        "remaining": 4986,
+        "used": 14,
+        "resetAt": "2026-11-29T07:52:53Z"
       },
       "rest": {
         "limit": 5000,
-        "remaining": 4998,
-        "used": 2,
-        "resetAt": "2026-11-28T08:20:08.000Z"
+        "remaining": 4996,
+        "used": 4,
+        "resetAt": "2026-11-29T07:53:08.000Z"
       }
     },
     "warnings": [
@@ -20228,11 +20244,11 @@
     "websiteUrl": null,
     "createdAt": "2021-05-05T04:01:46Z",
     "repoViews": 1,
-    "linesOfCodeChanged": 59193,
-    "linesAdded": 44646,
-    "linesDeleted": 14547,
-    "commitCount": 194,
-    "totalCommits": 525,
+    "linesOfCodeChanged": 59375,
+    "linesAdded": 44743,
+    "linesDeleted": 14632,
+    "commitCount": 195,
+    "totalCommits": 526,
     "totalPullRequests": 26,
     "totalPullRequestReviews": 1,
     "codeByteTotal": 1445410,
@@ -20288,14 +20304,14 @@
     "repositoriesContributedTo": 0,
     "discussionsStarted": 0,
     "discussionsAnswered": 0,
-    "totalContributions": 562,
+    "totalContributions": 563,
     "contributionStats": {
-      "longestStreak": 117,
-      "currentStreak": 117,
+      "longestStreak": 118,
+      "currentStreak": 118,
       "mostActiveDay": "Friday",
       "averagePerDay": 0.28,
       "averagePerWeek": 1.93,
-      "averagePerMonth": 8.27,
+      "averagePerMonth": 8.28,
       "monthlyBreakdown": [
         {
           "month": "2021-05",
@@ -20563,7 +20579,7 @@
         },
         {
           "month": "2026-11",
-          "contributions": 27
+          "contributions": 28
         }
       ],
       "yearlyBreakdown": [
@@ -20589,7 +20605,7 @@
         },
         {
           "year": "2026",
-          "contributions": 478
+          "contributions": 479
         }
       ],
       "peakDay": {
@@ -20664,23 +20680,23 @@
       "totalTopics": 0,
       "topTopics": [],
       "allTopics": [],
-      "contributionsThisYear": 478,
+      "contributionsThisYear": 479,
       "contributionsLastYear": 75,
-      "yearOverYearGrowth": 537.33,
+      "yearOverYearGrowth": 538.67,
       "mostProductiveMonth": {
         "month": "2026-06",
         "contributions": 156
       }
     },
     "contributionsCollection": {
-      "totalCommitContributions": 525,
+      "totalCommitContributions": 526,
       "restrictedContributionsCount": 0,
       "totalIssueContributions": 0,
       "totalRepositoryContributions": 9,
       "totalPullRequestContributions": 26,
       "totalPullRequestReviewContributions": 1,
       "contributionCalendar": {
-        "totalContributions": 562,
+        "totalContributions": 563,
         "weeks": [
           {
             "contributionDays": [
@@ -30009,8 +30025,16 @@
                 "date": "2026-11-27"
               },
               {
-                "contributionCount": 0,
+                "contributionCount": 1,
                 "date": "2026-11-28"
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "date": "2026-11-29"
               }
             ]
           }
@@ -30091,6 +30115,6 @@
     ],
     "closedIssues": 0,
     "openIssues": 0,
-    "fetchedAt": 1795850409654
+    "fetchedAt": 1795935190458
   }
 }
